@@ -10,9 +10,14 @@ Entry for [Your Fridge Light Saw Everything at 3 A.M.](https://make.fun/bounty/u
 
 ## The line
 
-> That's the last slice of your sister's birthday cake, you're 'checking it's fresh' at 3 a.m., and tomorrow the dog gets blamed — he already knows.
+> Your sister's birthday cake, last slice, 'just checking it's fresh' at 3 a.m. — the dog takes the blame at breakfast, but I don't sleep, and I saw your hand.
 
-146 characters. Names the leftover, gives the excuse, blames the dog at breakfast, and the last clause turns on who was actually awake.
+157 characters, spoken by the light with the door open:
+
+1. **The leftover**, named concretely: your sister's birthday cake, last slice.
+2. **The excuse** made in the moment: 'just checking it's fresh'.
+3. **Who gets blamed at breakfast**: the dog.
+4. **The turn**, in the last clause: the light never sleeps, and it saw your hand in the cake.
 
 ## Run
 
@@ -20,7 +25,7 @@ Entry for [Your Fridge Light Saw Everything at 3 A.M.](https://make.fun/bounty/u
 py -P -s main.py
 ```
 
-The program writes the line to `/output/entry.txt` (creating the directory if needed), prints it, and asserts it is 160 characters or fewer before writing anything.
+The program asserts all four beats and the 160-character limit before writing anything, then writes the line to `/output/entry.txt` (creating the directory if needed) and prints it with its length.
 
 ## License
 
